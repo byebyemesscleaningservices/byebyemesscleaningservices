@@ -1,16 +1,27 @@
-## Hi there 👋
+# ByeBye Mess Cleaning Services
 
-<!--
-**byebyemesscleaningservices/byebyemesscleaningservices** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Say goodbye to the mess — hello to a spotless home or workplace. ByeBye Mess Cleaning Services provides dependable, detail-oriented house cleaning and commercial cleaning across the San Francisco Peninsula & South Bay. Licensed and insured. Free estimates.
 
-Here are some ideas to get you started:
+- Address: 1840 Gateway Drive, Suite 400, San Mateo, CA 94404
+- Phone: (650) 647-1315
+- Email: info@byebyemesscleaningservices.com
+- Hours: Mon–Sat 8am–6pm, Sunday closed
+- Founded: 2021
+- Licensed & insured — Free estimates
+- Contact: Karita Rocha
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+
+- Recurring house cleaning
+- Office/commercial cleaning
+- Janitorial services
+- Airbnb/vacation rental turnovers
+- Post-construction cleanup
+
+## Service Area
+
+San Francisco Peninsula & South Bay (Pacifica to San Jose)
+
+## Website
+
+[https://www.byebyemesscleaningservices.com/](https://www.byebyemesscleaningservices.com/)
